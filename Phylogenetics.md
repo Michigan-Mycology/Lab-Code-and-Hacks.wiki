@@ -36,7 +36,7 @@ Then go down to "Parameters for MCMC" and change "Number of Generations" to some
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mrbays_parameters_mcmc.png)
 
-### Analyse Output
+### Analyze Output
 
 Once CIPRES has completed your job, download all the output files. Unzip the download and drag the two `.t` files (i.e., `infile.nex.run1.t` and `infile.nex.run2.t`) into a Geneious Prime directory. For each one separately, click the file, click "Tree", and choose your output directory (just choose same one that contains the two `.t` files). In "Consensus Tree Builder", change "Support Threshold %" to 95. Click "OK". 
 
