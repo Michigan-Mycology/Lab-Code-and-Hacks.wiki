@@ -28,8 +28,13 @@ Click "File > Export", scroll to the bottom of the list, and select "Export NEXU
 
 ### Run `MrBayes` in CIPRES
 
-Make a CIPRES profile if you have not yet done so. 
+Make a CIPRES profile if you have not yet done so. Create a new folder for your project. Click "Data" in the file tree to the left and upload your `MrBayes` NEXUS alignment. Then click on "Tasks" in the file tree and click "Create New Task". Give your task a description. Select your input data (the alignment we just uploaded). This will bring you to the "Select Tool" tab. Scroll down and click "MrBayes on XSEDE (3.2.7a)". Back in the "Task Summary" tab, click "148 Paramaters Set" (the button for the Input Parameters section). In the "Simple Parameters" section, uncheck "My Data Contains a MrBayes Data Block (CHECK THIS OR MrBayes BLOCK ENTRIES WILL BE OVERWRITTEN!!!)" (we want to overwrite the default  `MrBayes` block outputted by `Mesquite`) and change the default 168 "Maximum Hours to Run" to something much smaller, like 8. 
 
+![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mrbayes_simple_parameters.png)
+
+Go down to "Advanced Parameters" and change settings in the "Likelihood Model Parameters" section. I don't know what all these options are so you will need to investigate them according to the best substitution model given to you by `IQTREE`'s `ModelFinder`. For my analysis of _Tolypocladium_ ITS sequences I used the model HKY+F+I+G4, which resulted in the following settings:
+
+![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mrbayes_likelihood_model_parameters.png) 
 
 # Visualize and Edit Tree
 
