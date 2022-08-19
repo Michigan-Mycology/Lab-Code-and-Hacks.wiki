@@ -22,13 +22,17 @@ Select your interpreter (FASTA) and save the imported file as a NEXUS file. You 
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_character_matrix.png)
 
-Click "File > Export", scroll to the bottom of the list, and select "Export NEXUS for MrBayes". 
+Click "File > Export", scroll to the bottom of the list, and select "Export NEXUS for MrBayes". You can just accept the default settings in the next window by clicking "Export" (in CIPRES there will be a prompt asking us if we want to ignore this MrBayes block and we will because we will adjust the settings in CIPRES). 
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_export_nexus_mrbayes.png)
 
 
 # Visualize and Edit Tree
+
 # References
+
 IQTREE
+
 CIPRES
+
 MrBayes
