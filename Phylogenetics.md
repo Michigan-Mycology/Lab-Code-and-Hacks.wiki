@@ -18,11 +18,7 @@ To get started, you need to reformat your alignment in NEXUS format, and not jus
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_open_file.png)
 
-Select your interpreter (FASTA) and save the imported file as a NEXUS file. You should see a Character Matrix window that looks something like this:
-
-![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_character_matrix.png)
-
-Click "File > Export", scroll to the bottom of the list, and select "Export NEXUS for MrBayes". You can just accept the default settings in the next window by clicking "Export" (we will override these settings when we run `MrBayes` in CIPRES). 
+Select your interpreter (FASTA) and save the imported file as a NEXUS file. You should see a Character Matrix window. Click "File > Export", scroll to the bottom of the list, and select "Export NEXUS for MrBayes". You can just accept the default settings in the next window by clicking "Export" (we will override these settings when we run `MrBayes` in CIPRES). 
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_export_nexus_mrbayes.png)
 
