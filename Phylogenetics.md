@@ -26,6 +26,10 @@ Click "File > Export", scroll to the bottom of the list, and select "Export NEXU
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_export_nexus_mrbayes.png)
 
+### Run `MrBayes` in CIPRES
+
+Make a CIPRES profile if you have not yet done so. 
+
 
 # Visualize and Edit Tree
 
