@@ -11,6 +11,7 @@
 
 To get started, you need to reformat your alignment in NEXUS format, and not just the standard NEXUS format, but a unique `MrBayes` NEXUS format. This is done with [`Mesquite`](https://github.com/MesquiteProject/MesquiteCore/releases). On a Mac, run `Mesquite` by double clicking the `Mesquite.jar` file. The first time you are opening it, you will need to "control click", select "open", and tell the computer yes you trust this file. 
 
+
 # Visualize and Edit Tree
 # References
 IQTREE
