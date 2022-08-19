@@ -46,6 +46,8 @@ You will then see the consensus tree. You can click your outgroup sequence and t
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_geneious_consensus_posterior_probability.png)
 
+I'm not really sure why we make two trees, but you can do this for both of them and see if they are in agreement. 
+
 # Visualize and Edit Tree
 
 # References
