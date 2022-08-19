@@ -22,7 +22,7 @@ Select your interpreter (FASTA) and save the imported file as a NEXUS file. You 
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_character_matrix.png)
 
-Click "File > Export", scroll to the bottom of the list, and select "Export NEXUS for MrBayes". You can just accept the default settings in the next window by clicking "Export" (in CIPRES there will be a prompt asking us if we want to ignore this MrBayes block and we will because we will adjust the settings in CIPRES). 
+Click "File > Export", scroll to the bottom of the list, and select "Export NEXUS for MrBayes". You can just accept the default settings in the next window by clicking "Export" (we will override these settings when we run `MrBayes` in CIPRES). 
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mesquite_export_nexus_mrbayes.png)
 
@@ -32,9 +32,23 @@ Make a CIPRES profile if you have not yet done so. Create a new folder for your 
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mrbayes_simple_parameters.png)
 
-Go down to "Advanced Parameters" and change settings in the "Likelihood Model Parameters" section. I don't know what all these options are so you will need to investigate them according to the best substitution model given to you by `IQTREE`'s `ModelFinder`. For my analysis of _Tolypocladium_ ITS sequences I used the model HKY+F+I+G4, which resulted in the following settings:
+Go down to "Advanced Parameters" and change settings in the "Likelihood Model Parameters" section. I don't know what all these options are so you will need to investigate them according to the best substitution model given to you by `IQTREE`'s `ModelFinder`. For my analysis of _Tolypocladium_ ITS sequences I used the model HKY+F+I+G4, which resulted in the following settings (changes to Nst= and Rates=):
 
 ![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mrbayes_likelihood_model_parameters.png) 
+
+Then go down to "Parameters for MCMC" and change "Number of Generations" to something in the millions, like 2,000,000. These are all the basic settings that need to be changed. Feel free to change other default settings as you feel fit. Click "Save Parameters" to be taken back to the main task window. Click "Save and Run Task". 
+
+![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_mrbays_parameters_mcmc.png)
+
+### Analyse Output
+
+Once CIPRES has completed your job, download all the output files. Unzip the download and drag the two `.t` files (i.e., `infile.nex.run1.t` and `infile.nex.run2.t`) into a Geneious Prime directory. For each one separately, click the file, click "Tree", and choose your output directory (just choose same one that contains the two `.t` files). In "Consensus Tree Builder", change "Support Threshold %" to 95. Click "OK". 
+
+![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_geneious_consensus_tree_builder.png)
+
+You will then see the consensus tree. You can click your outgroup sequence and then click "Root" to root your tree. You might see lots of polytomies and then select branches with values that are greater than 95. These are your posterior probability values. When editing your tree for publication, you can thicken these branches that have greater than 95 posterior probability, which actually serves as a statistical measure of support (we choose 95 because alpha = 0.05). 
+
+![](https://github.com/Michigan-Mycology/Lab-Code-and-Hacks/blob/master/Wiki/phylogenetics_geneious_consensus_posterior_probability.png)
 
 # Visualize and Edit Tree
 
